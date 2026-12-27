@@ -30,18 +30,3 @@ The static enquiry form uses `mailto:` and opens the visitor's email client. For
 
 ## Important content note
 Portfolio case studies deliberately avoid invented client results, testimonials or performance metrics. Replace placeholders with verified project information as it becomes available.
-<<<<<<< HEAD
-
-## Backend
-The professional backend is included in `backend/` and can serve the entire site.
-
-1. Install Node.js 20+.
-2. Open a terminal in `backend/` and run `npm install`.
-3. Copy `.env.example` to `.env` and configure the admin credentials, JWT secret and optional SMTP settings.
-4. Run `npm run seed-admin`.
-5. Run `npm start`.
-6. Open `http://localhost:4000` for the website and `http://localhost:4000/admin/` for enquiry management.
-
-The Contact page is connected to `POST /api/enquiries`, with validation, rate limiting, a honeypot field, SQLite storage and optional SMTP notification.
-=======
->>>>>>> 8ab4cbc (project updated)
